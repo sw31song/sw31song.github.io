@@ -37,12 +37,14 @@
         <li>
           <span style="display: flex; align-items: baseline;">
             <i class="fas fa-fw fa-envelope icon-pad-right" style="flex-shrink: 0;" aria-hidden="true"></i>
-            <span style="min-width: 0; white-space: normal; overflow-wrap: anywhere;">
+            <span style="min-width: 0; white-space: normal; overflow-wrap: anywhere; text-align: left;">
               {% if author.email %}
-                <a style="display: block;" href="mailto:{{ author.email }}">{{ author.email | escape }} (Personal)</a>
+                <a style="display: inline; padding: 0; margin: 0;" href="mailto:{{ author.email }}">{{ author.email | escape }}</a>
+                <span style="display: block; padding: 0; margin: 0;">(Personal)</span>
               {% endif %}
               {% if author.email_organization %}
-                <a style="display: block;" href="mailto:{{ author.email_organization }}">{{ author.email_organization | escape }} (Organization)</a>
+                <a style="display: inline; padding: 0; margin: 0;" href="mailto:{{ author.email_organization }}">{{ author.email_organization | escape }}</a>
+                <span style="display: block; padding: 0; margin: 0;">(Organization)</span>
               {% endif %}
             </span>
           </span>
