@@ -22,4 +22,13 @@
 <link rel="icon" href="{{ base_path }}/images/favicon.ico"/>
 <meta name="theme-color" content="var(--global-bg-color)"/>
 
+{% if page.url == "/" %}
+<style>
+  .page__content h2#about-me > a[href="#about-me"],
+  .page__content h2#research-interests > a[href="#research-interests"] {
+    display: none !important;
+  }
+</style>
+{% endif %}
+
 <!-- end custom head snippets -->
