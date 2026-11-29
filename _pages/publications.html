@@ -6,31 +6,29 @@ author_profile: true
 ---
 
 {% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
+  <p>You can also find my articles on <a href="{{ site.author.googlescholar }}">Google Scholar</a>.</p>
 {% endif %}
 
-{% include base_path %}
+<h2>International Journals</h2>
+<hr>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<article class="publication-entry">
+  <h3><a href="https://doi.org/10.1016/j.shaw.2022.04.005">Occupational Exposure to Refractory Ceramic Fibers in the Semiconductor Scrubber Manufacturing Industry</a></h3>
+  <p><strong>Song, S.</strong>, et al. (2022). <em>Safety and Health at Work</em>, 13(3), 357–363.<br>
+  <a href="https://doi.org/10.1016/j.shaw.2022.04.005">DOI: 10.1016/j.shaw.2022.04.005</a></p>
+</article>
 
+<article class="publication-entry">
+  <h3><a href="https://doi.org/10.1016/j.envres.2019.109078">Behavioral Characteristics of Polyhexamethyleneguanidine (PHMG) Particles in Aqueous Solution and Air when Sprayed into an Ultrasonic Humidifier</a></h3>
+  <p>Kim, S., Park, S., Jo, H., <strong>Song, S.</strong>, Ham, S., &amp; Yoon, C. (2020). <em>Environmental Research</em>, 182, 109078.<br>
+  <a href="https://doi.org/10.1016/j.envres.2019.109078">DOI: 10.1016/j.envres.2019.109078</a></p>
+</article>
 
+<h2>Korean Journal</h2>
+<hr>
 
+<article class="publication-entry">
+  <h3><a href="https://doi.org/10.17262/KJPH.2020.12.57.2.9">Changes in Concentrations of PM<sub>2.5</sub> and CO in Gers by Fuel Change in Ulaanbaatar, Mongolia</a></h3>
+  <p><strong>Song, S.</strong>, et al. (2020). <em>The Korean Journal of Public Health</em>, 57(2), 9–16.<br>
+  <a href="https://doi.org/10.17262/KJPH.2020.12.57.2.9">DOI: 10.17262/KJPH.2020.12.57.2.9</a></p>
+</article>
