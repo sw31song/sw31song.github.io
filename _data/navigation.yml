@@ -1,7 +1,4 @@
 main:
-  - title: "About"
-    url: /
-
   - title: "CV"
     url: /files/2_Seungwhan%20Song_Curriculum%20Vitae_updated.pdf
 
