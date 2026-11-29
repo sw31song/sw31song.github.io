@@ -33,11 +33,20 @@
       {% if author.uri %}
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
       {% endif %}
-      {% if author.email %}
-        <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ author.email | escape }} (Personal)</a></li>
-      {% endif %}
-      {% if author.email_organization %}
-        <li><a href="mailto:{{ author.email_organization }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ author.email_organization | escape }} (Organization)</a></li>
+      {% if author.email or author.email_organization %}
+        <li>
+          <span style="display: flex; align-items: baseline;">
+            <i class="fas fa-fw fa-envelope icon-pad-right" style="flex-shrink: 0;" aria-hidden="true"></i>
+            <span style="min-width: 0; white-space: normal; overflow-wrap: anywhere;">
+              {% if author.email %}
+                <a style="display: block;" href="mailto:{{ author.email }}">{{ author.email | escape }} (Personal)</a>
+              {% endif %}
+              {% if author.email_organization %}
+                <a style="display: block;" href="mailto:{{ author.email_organization }}">{{ author.email_organization | escape }} (Organization)</a>
+              {% endif %}
+            </span>
+          </span>
+        </li>
       {% endif %}
 
       <!-- Font Awesome and Academicons icons / Academic websites -->
