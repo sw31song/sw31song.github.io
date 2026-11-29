@@ -3,7 +3,7 @@ main:
     url: /
 
   - title: "CV"
-    url: /cv/
+    url: /files/Seungwhan_Song_CV.pdf
 
   - title: "Publications"
     url: /publications/
