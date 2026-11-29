@@ -5,5 +5,5 @@ permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
-redirect_to: /files/Seungwhan%20Song_Curriculum%20Vitae_updated.pdf
+redirect_to: /files/2_Seungwhan%20Song_Curriculum%20Vitae_updated.pdf
 ---
