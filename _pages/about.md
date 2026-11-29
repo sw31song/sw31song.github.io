@@ -9,9 +9,9 @@ redirect_from:
 
 ## About Me
 
-I am an environmental and occupational health researcher with an MPH in Environmental and Occupational Health Sciences. My research focuses on exposure assessment, airborne pollutants, and the health effects of environmental and occupational exposures.
+I am currently working as an industrial hygienist at Samsung Electronics in Hwaseong, South Korea. My main role involves assessing potential exposures to hazardous substances in manufacturing environments, focusing on both workers and workplaces, with the goal of preventing and mitigating chemical exposure risks.
 
-My research experience includes aerosol characterization, workplace exposure assessment, and household air pollution monitoring. I am particularly interested in understanding how personal exposures vary over time and developing methods to better estimate exposure and evaluate its health effects.
+Prior to joining Samsung Electronics, I studied environmental health, with a particular focus on occupational health. I have a strong interest in human exposure assessment of airborne hazardous substances, especially in developing countries and environments.
 
 ## Research Interests
 
