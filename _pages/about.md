@@ -9,7 +9,7 @@ redirect_from:
 
 ## About Me
 
-I am currently working as an industrial hygienist at Samsung Electronics in Hwaseong, South Korea. My main role involves assessing potential exposures to hazardous substances in manufacturing environments, focusing on both workers and workplaces, with the goal of preventing and mitigating chemical exposure risks.
+I am currently working as an industrial hygienist at Samsung Electronics in South Korea. My main role involves assessing potential exposures to hazardous substances in manufacturing environments, focusing on both workers and workplaces, with the goal of preventing and mitigating chemical exposure risks.
 
 Prior to joining Samsung Electronics, I studied environmental health, with a particular focus on occupational health. I have a strong interest in human exposure assessment of airborne hazardous substances, especially in developing countries and environments.
 
