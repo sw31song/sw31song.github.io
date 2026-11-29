@@ -28,7 +28,7 @@
         <li class="author__desktop"><i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i>{{ author.location }}</li>
       {% endif %}
       {% if author.employer %}
-        <li class="author__desktop"><span style="display: flex; align-items: baseline;"><i class="fas fa-fw fa-building-columns icon-pad-right" style="flex-shrink: 0;" aria-hidden="true"></i><span style="white-space: normal; min-width: 0;">{{ author.employer | escape | replace: ", ", ",<br>" }}</span></span></li>
+        <li class="author__desktop"><span style="display: flex; align-items: baseline;"><i class="fas fa-fw fa-briefcase icon-pad-right" style="flex-shrink: 0;" aria-hidden="true"></i><span style="white-space: normal; min-width: 0;">{{ author.employer | escape | replace: ", ", ",<br>" }}</span></span></li>
       {% endif %}
       {% if author.uri %}
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
