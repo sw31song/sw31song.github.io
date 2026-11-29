@@ -15,8 +15,14 @@ My research experience includes aerosol characterization, workplace exposure ass
 
 ## Research Interests
 
-- Occupational and environmental exposure assessment
-- Air pollution and ultrafine particles
-- Exposure measurement and modeling
-- Short-term health effects of airborne pollutants
-- Exposure reduction and prevention strategies
+**Environmental and Occupational Exposure Assessment**  
+Characterization of air pollutant exposures in residential and occupational settings
+
+**Air Pollution Monitoring**  
+Measurement of particulate and gaseous pollutants using analytical and real-time instruments
+
+**Environmental Epidemiology and Health Effects**  
+Investigation of associations between air pollution exposure patterns and adverse health outcomes
+
+**Exposure Modeling and Prediction**  
+Analysis of temporal variability in exposure using statistical and physical models
