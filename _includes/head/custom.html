@@ -28,6 +28,17 @@
   .page__content h2#research-interests > a[href="#research-interests"] {
     display: none !important;
   }
+  .research-interest-epidemiology {
+    container-type: inline-size;
+  }
+  @media (min-width: 1024px) {
+    @supports (font-size: 1cqi) {
+      .research-interest-epidemiology .research-interest-description {
+        font-size: min(1em, 2.2cqi);
+        white-space: nowrap;
+      }
+    }
+  }
 </style>
 {% endif %}
 
