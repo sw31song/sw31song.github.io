@@ -16,11 +16,14 @@ author_profile: true
   September 2021 &middot; Poster Presentation</p>
   {% assign rcf_poster = site.static_files | where: "path", "/files/rcf-ioha-2021-poster.png" | first %}
   {% if rcf_poster %}
-  <figure style="margin: 1em 0 2em; max-width: 100%;">
-    <a href="{{ '/files/rcf-ioha-2021-poster.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-resolution IOHA 2021 research poster">
-      <img src="{{ '/files/rcf-ioha-2021-poster.png' | relative_url }}" alt="Occupational Exposure to Refractory Ceramic Fibers in the Semiconductor Scrubber Manufacturing Industry — IOHA 2021 poster" width="2544" height="3600" loading="lazy" style="display: block; width: 100%; height: auto; margin: 0 auto;">
-    </a>
-  </figure>
+  <details style="margin: 0.7em 0 1.5em;">
+    <summary style="cursor: pointer; color: var(--global-link-color);">View Poster</summary>
+    <figure style="margin: 1em 0; max-width: 100%;">
+      <a href="{{ '/files/rcf-ioha-2021-poster.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-resolution IOHA 2021 research poster">
+        <img src="{{ '/files/rcf-ioha-2021-poster.png' | relative_url }}" alt="Occupational Exposure to Refractory Ceramic Fibers in the Semiconductor Scrubber Manufacturing Industry — IOHA 2021 poster" width="2544" height="3600" loading="lazy" style="display: block; width: 100%; height: auto; margin: 0 auto;">
+      </a>
+    </figure>
+  </details>
   {% endif %}
 </article>
 
