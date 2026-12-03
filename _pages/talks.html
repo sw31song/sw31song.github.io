@@ -29,6 +29,17 @@ author_profile: true
   <p><strong>Song, S.</strong>, &amp; Yoon, C.<br>
   4th Asian Network of Occupational Hygiene (ANOH)<br>
   November 2019 &middot; Poster Presentation</p>
+  {% assign anoh_poster = site.static_files | where: "path", "/files/anoh-2019-laboratory-accident-poster.png" | first %}
+  {% if anoh_poster %}
+  <details style="margin: 0.7em 0 1.5em;">
+    <summary style="cursor: pointer; color: var(--global-link-color);">View Poster</summary>
+    <figure style="margin: 1em 0; max-width: 100%;">
+      <a href="{{ '/files/anoh-2019-laboratory-accident-poster.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-resolution ANOH 2019 research poster">
+        <img src="{{ '/files/anoh-2019-laboratory-accident-poster.png' | relative_url }}" alt="A Study on Laboratory Accident Trends at a University for the Last 5 years in Korea — ANOH 2019 poster" width="2547" height="3600" loading="lazy" style="display: block; width: 100%; height: auto; margin: 0 auto;">
+      </a>
+    </figure>
+  </details>
+  {% endif %}
 </article>
 
 <h2>Korean Conferences — 3 Presentations</h2>
