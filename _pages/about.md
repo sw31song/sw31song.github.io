@@ -21,8 +21,10 @@ Characterization of air pollutant exposures in residential and occupational sett
 **Air Pollution Monitoring**  
 Measurement of particulate and gaseous pollutants using analytical and real-time instruments
 
-**Environmental Epidemiology and Health Effects**  
-Investigation of associations between air pollution exposure patterns and adverse health outcomes
+<p class="research-interest-epidemiology">
+  <strong>Environmental Epidemiology and Health Effects</strong><br>
+  <span class="research-interest-description">Investigation of associations between air pollution exposure patterns and adverse health outcomes</span>
+</p>
 
 **Exposure Modeling and Prediction**  
 Analysis of temporal variability in exposure using statistical and physical models
