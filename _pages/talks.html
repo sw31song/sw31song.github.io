@@ -14,6 +14,14 @@ author_profile: true
   <p><strong>Song, S.</strong>, Kim, S., Kim, D., &amp; Yoon, C.<br>
   12th International Occupational Hygiene Association (IOHA) Scientific Conference<br>
   September 2021 &middot; Poster Presentation</p>
+  {% assign rcf_poster = site.static_files | where: "path", "/files/rcf-ioha-2021-poster.png" | first %}
+  {% if rcf_poster %}
+  <figure style="margin: 1em 0 2em; max-width: 100%;">
+    <a href="{{ '/files/rcf-ioha-2021-poster.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-resolution IOHA 2021 research poster">
+      <img src="{{ '/files/rcf-ioha-2021-poster.png' | relative_url }}" alt="Occupational Exposure to Refractory Ceramic Fibers in the Semiconductor Scrubber Manufacturing Industry — IOHA 2021 poster" width="2544" height="3600" loading="lazy" style="display: block; width: 100%; height: auto; margin: 0 auto;">
+    </a>
+  </figure>
+  {% endif %}
 </article>
 
 <article class="conference-entry">
