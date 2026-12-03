@@ -53,6 +53,17 @@ author_profile: true
   <p><strong>Song, S.</strong>, Jang, J., Jeong, B., &amp; Choi, W.<br>
   Korean Industrial Hygiene Association Summer Conference<br>
   August 2026 &middot; Poster Presentation</p>
+  {% assign kiha_poster = site.static_files | where: "path", "/files/kiha-2026-respirator-fit-poster.png" | first %}
+  {% if kiha_poster %}
+  <details style="margin: 0.7em 0 1.5em;">
+    <summary style="cursor: pointer; color: var(--global-link-color);"><span>View Poster</span></summary>
+    <figure style="margin: 1em 0 1em 0; max-width: 100%;">
+      <a href="{{ '/files/kiha-2026-respirator-fit-poster.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-resolution KIHA 2026 research poster">
+        <img src="{{ '/files/kiha-2026-respirator-fit-poster.png' | relative_url }}" alt="Factors Affecting the Fit of Elastomeric Respirators: A Systematic Review — KIHA 2026 poster" width="2547" height="3600" loading="lazy" style="display: block; width: 75%; max-width: 900px; height: auto; margin: 0;">
+      </a>
+    </figure>
+  </details>
+  {% endif %}
 </article>
 
 <article class="conference-entry">
